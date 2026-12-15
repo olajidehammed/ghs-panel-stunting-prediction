@@ -34,7 +34,7 @@ for sc,c in v.groupby('scenario'):
   if yy.nunique()==2:
    row.update(metrics(yy,pp));row['brier_constant_development']=brier_score_loss(yy,np.repeat(y.mean(),len(yy)))
    if sc=='near' and sub=='household_disjoint':
-    rng=np.random.default_rng(2026);groups=list(t.groupby('state_ea').indices.values());yy=yy.to_numpy();pp=pp.to_numpy()
+    rng=np.random.default_rng(2026);groups=list(t.groupby(['state','ea']).indices.values());yy=yy.to_numpy();pp=pp.to_numpy()
     for i in range(1000):
      ix=np.concatenate([groups[j] for j in rng.integers(0,len(groups),len(groups))]);yt=yy[ix]
      if len(set(yt))==2:vb.append(dict(auroc=roc_auc_score(yt,pp[ix]),brier=brier_score_loss(yt,pp[ix])))
