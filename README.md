@@ -68,8 +68,6 @@ WHO reference sources and the local input requirements are documented in [docs/I
 
 The analysis is retrospective, unweighted and conditional on selected eligible cohorts. Later survey information contributes to retrospective age/sex eligibility, although predictors are baseline-only. Grouped validation and conditional resampling do not remove selection bias, measurement uncertainty or all model-fitting uncertainty. Earlier-period evaluation concerns the geographical benchmark only and is not independent prospective external validation. No clinical deployment, causal inference, nationally representative incidence or fairness claims are supported. See [docs/METHODS.md](docs/METHODS.md).
 
-## Citation, license and disclosure
-
+## Citation and license
 Use [CITATION.cff](CITATION.cff) to cite the research code. The MIT license applies to original code and documentation in this repository, not to third-party survey data, WHO reference material or private inputs.
 
-ChatGPT assisted with statistical coding, debugging, analysis, interpretation and manuscript drafting during November–December 2026. The author is responsible for the accuracy and integrity of the research.
