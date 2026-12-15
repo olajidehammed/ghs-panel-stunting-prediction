@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite this repository."
+title: "Nigeria GHS-Panel: Longitudinal Childhood Stunting Prediction"
+type: software
+authors:
+  - family-names: "Olajide"
+    given-names: "Hammed Abolade"
+    orcid: "https://orcid.org/0009-0008-9834-7358"
+repository-code: "https://github.com/olajidehammed/ghs-panel-stunting-prediction"
+keywords:
+  - childhood stunting
+  - prediction modelling
+  - longitudinal analysis
+  - Nigeria
+  - GHS-Panel
+  - machine learning
+license: MIT
