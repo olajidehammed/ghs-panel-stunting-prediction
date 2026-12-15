@@ -1,0 +1,20 @@
+# Default deny: only explicitly allowed code and documentation are trackable.
+*
+!*/
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/requirements.txt
+!/preflight.py
+!/run_private.sh
+!/SOURCE_SHA256.txt
+!/docs/INPUTS.md
+!/docs/METHODS.md
+!/phase11/phase11_correct.py
+!/phase15/phase15.py
+!/phase16/rebuild.py
+!/phase16/models.py
+!/phase16/fixed_C_sensitivity.py
+!/phase16/freeze_and_validate.py
+!/audit/independent_audit.py
